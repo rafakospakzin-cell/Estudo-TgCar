@@ -10,9 +10,11 @@ int main() {
 
     char lugar;
 
-    printf("Olá mundo");
-    printf("Onde estou ?");
+    printf("Olá mundo"\n);
+    printf("Onde estou ?"\n);
     scanf("%s", &lugar);
+    print("Estou no %s ? O que é isso?"\n);
+
 
     return 0;
 }
