@@ -8,12 +8,12 @@ int main() {
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
 
-    char lugar;
+    char lugar[50];
 
-    printf("Olá mundo"\n);
-    printf("Onde estou ?"\n);
+    printf("Olá mundo\n");
+    printf("Onde estou ?\n");
     scanf("%s", &lugar);
-    print("Estou no %s ? O que é isso?"\n);
+    printf("Estou no %s? O que é isso?\n", lugar);
 
 
     return 0;
