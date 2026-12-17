@@ -9,6 +9,8 @@ int main() {
     SetConsoleCP(CP_UTF8);
 
     printf("Olá mundo");
+    printf("Onde estou ?");
+    
 
     return 0;
 }
