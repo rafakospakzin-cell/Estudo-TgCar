@@ -12,12 +12,16 @@ int main() {
     int vendacarro;
     char respostavenda[10];
     int trocacarro;
-    float numerowhatsapp[12];
+    char numerowhatsapp[12];
+    int continuar = 1;
 
     printf("Olá, bem vindo ao TgCar, por favor, qual o seu nome?\n");
     scanf("%s", nome);
 
     printf("%s, é um prazer ter você em nossa loja, por favor, diga-nos o que lhe interessa hoje?\n", nome);
+
+    while (continuar == 1) {
+
     printf("1. Comprar veiculo\n");
     printf("2. Vender veiculo\n");
     printf("3. Trocar veiculo\n");
@@ -25,6 +29,8 @@ int main() {
     printf("5. Sair\n");
 
     scanf("%d", &opcao);
+
+    
 
     switch (opcao) {
         case 1:
@@ -178,7 +184,7 @@ int main() {
 
                 case 4:
                     printf("Por favor, digite seu número de Whatsapp:\n");
-                    scanf("%f", numerowhatsapp);
+                    scanf("%s", numerowhatsapp);
 
                     printf("Certo, assim que possível, entraremos em contato para um melhor atendimento! Obrigado e volte sempre!\n");
                 break;
@@ -191,12 +197,13 @@ int main() {
 
         case 5:
             printf("Obrigado por nos visitar, espero que volte em breve!\n");
+            continuar = 0;
             break;
 
         default:
             printf("Opção invalida!\n");
             break;
     }
-
+}
     return 0;
 }
