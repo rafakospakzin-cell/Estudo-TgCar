@@ -12,6 +12,7 @@ int main() {
     int vendacarro;
     char respostavenda[10];
     int trocacarro;
+    float numerowhatsapp[12];
 
     printf("Olá, bem vindo ao TgCar, por favor, qual o seu nome?\n");
     scanf("%s", nome);
@@ -117,7 +118,7 @@ int main() {
             printf("1. Celta\n");
             printf("2. Vectra\n");
             printf("3. Palio\n");
-            printf("4. Caso seu veículo não esteja cadastrado, deixe seu número de whatsapp conosco que entraremos em contato com você");
+            printf("4. Caso seu veículo não esteja cadastrado, deixe seu número de whatsapp conosco que entraremos em contato com você\n");
             scanf("%d", &trocacarro);
 
             switch (trocacarro) {
@@ -175,15 +176,17 @@ int main() {
                     }
                 break;
 
+                case 4:
+                    printf("Por favor, digite seu número de Whatsapp:\n");
+                    scanf("%f", numerowhatsapp);
+
+                    printf("Certo, assim que possível, entraremos em contato para um melhor atendimento! Obrigado e volte sempre!\n");
+                break;
             }
             break;
         
         case 4:
-            printf("Você escolheu olhar o estoque!\n");
-            printf("No momento temos disponivel esses carros\n");
-            printf("Celta\n");
-            printf("Vectra\n");
-            printf("Palio\n");
+            printf("Você escolheu olhar o estoque!\nNo momento temos disponivel esses carros:\nCelta\nVectra\nPalio\n");
             break;
 
         case 5:
