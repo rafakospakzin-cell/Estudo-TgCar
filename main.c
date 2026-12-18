@@ -8,7 +8,10 @@ int main() {
 
     char nome[50];
     int opcao;
-    int carro;
+    int compracarro;
+    int vendacarro;
+    char respostavenda[10];
+    int trocacarro;
 
     printf("Olá, bem vindo ao TgCar, por favor, qual o seu nome?\n");
     scanf("%s", nome);
@@ -28,17 +31,117 @@ int main() {
             printf("1. Celta no valor de R$ 15.000\n");
             printf("2. Vectra no valor de R$ 20.000\n");
             printf("3. Palio no valor de R$ 21.000\n");
-            printf("4. Astra no valor de R$ 22.000\n");
-            printf("5. Gol g4 no valor de R$ 25.000\n");
-            printf("6. Corolla no valor de R$ 40.000\n");
-            break;
+
+            scanf("%d", &compracarro);
+
+            switch (compracarro) {
+                case 1:
+                    printf("Parabéns pela escolha do Celta, tenho certeza que não vai se arrepender\n");
+                    break;
+
+                case 2:
+                    printf("Parabéns pela escolha do Vectra, tenho certeza que não vai se arrepender\n");
+                    break;
+                    
+                case 3:
+                    printf("Parabéns pela escolha do Palio, tenho certeza que não vai se arrepender\n");
+                    break;
+            }
+            break;  
 
         case 2:
             printf("Você escolheu vender um veiculo!\n");
+            printf("Por favor, me diga qual o modelo do seu veiculo ?\n");
+            printf("1. Celta\n");
+            printf("2. Vectra\n");
+            printf("3. Palio\n");
+
+            scanf("%d", &vendacarro);
+
+            switch (vendacarro) {
+                case 1:
+                    printf("Conseguimos pagar R$ 12.500, deseja seguir com a venda ?\n");
+                    scanf("%9s", respostavenda);
+
+                    if (strcasecmp(respostavenda, "sim") == 0)  {
+                        printf("Aqui está seu dinheiro, muito obrigado e volte sempre!\n");
+                    }
+
+                    else if (strcasecmp(respostavenda, "nao") == 0) {
+                        printf("Tudo bem, é o melhor valor que conseguimos chegar, qualquer coisa estamos aqui, volte sempre!");
+                    }
+
+                    else {
+                        printf("Resposta inválida\n");  
+                    }
             break;
+
+                case 2:
+                    printf("Conseguimos pagar R$ 15.000, deseja seguir com a venda ?\n");
+                    scanf("%9s", respostavenda);
+
+                    if (strcasecmp(respostavenda, "sim") == 0)  {
+                        printf("Aqui está seu dinheiro, muito obrigado e volte sempre!\n");
+                    }
+
+                    else if (strcasecmp(respostavenda, "nao") == 0) {
+                        printf("Tudo bem, é o melhor valor que conseguimos chegar, qualquer coisa estamos aqui, volte sempre!");
+                    }
+
+                    else {
+                        printf("Resposta inválida\n");  
+                    }
+            break;
+
+                case 3:
+                    printf("Conseguimos pagar R$ 16.000, deseja seguir com a venda ?\n");
+                    scanf("%9s", respostavenda);
+
+                    if (strcasecmp(respostavenda, "sim") == 0)  {
+                        printf("Aqui está seu dinheiro, muito obrigado e volte sempre!\n");
+                    }
+
+                    else if (strcasecmp(respostavenda, "nao") == 0) {
+                        printf("Tudo bem, é o melhor valor que conseguimos chegar, qualquer coisa estamos aqui, volte sempre!");
+                    }
+
+                    else {
+                        printf("Resposta inválida\n");  
+                    }
+            break;
+        }
 
         case 3:
             printf("Você escolheu trocar um veiculo!\n");
+            printf("Qual veiculo o senhor tem ?\n");
+            printf("1. Celta\n");
+            printf("2. Vectra\n");
+            printf("3. Palio\n");
+            printf("4. Caso seu veículo não esteja cadastrado, deixe seu número de whatsapp conosco que entraremos em contato com você");
+            scanf("%d", &trocacarro);
+
+            switch (trocacarro) {
+                case 1:
+                    printf("No Celta, conseguimos pegar ele para troca no valor de R$ 14.000\n");
+                    printf("Porém não temos veiculo neste valor, o senhor tem mais valor para complementar ?\n");
+                    scanf("%9s", respostavenda);
+
+                    if(strcasecmp(respostavenda, "sim") == 0){
+                        printf("Que maravilha, venha ver nosso estoque e os valores e veja qual te agrada\n");
+                    }
+
+                    else if (strcasecmp(respostavenda, "nao") == 0){
+                        printf("Poxa, tudo bem, caso mude de ideia estaremos pronto para te atender novamente!\n");
+                    }
+
+                    else {
+                        printf("Resposta invalida");
+                    }
+                break;
+
+                case 2:
+
+            }
             break;
         
         case 4:
