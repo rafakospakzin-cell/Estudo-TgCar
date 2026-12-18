@@ -127,25 +127,63 @@ int main() {
                     scanf("%9s", respostavenda);
 
                     if(strcasecmp(respostavenda, "sim") == 0){
-                        printf("Que maravilha, venha ver nosso estoque e os valores e veja qual te agrada\n");
+                        printf("Que maravilha, vamos ver nosso estoque e você diz qual melhor te agrada!\n");
                     }
 
-                    else if (strcasecmp(respostavenda, "nao") == 0){
+                    else if(strcasecmp(respostavenda, "nao") == 0){
                         printf("Poxa, tudo bem, caso mude de ideia estaremos pronto para te atender novamente!\n");
                     }
 
                     else {
-                        printf("Resposta invalida");
+                        printf("Resposta invalida\n");
                     }
                 break;
 
                 case 2:
+                    printf("No Vectra, conseguimos pegar ele para troca no valor de R$ 18.500\n");
+                    printf("Nessa faixa de preço, temos o Celta novinho disponível, gostaria de estar adquirindo ?\n");
+                    scanf("%9s", respostavenda);
+
+                    if(strcasecmp(respostavenda, "sim") == 0){
+                        printf("Que maravilha, me acompanhe para o setor financeiro, vamos preencher as papeladas, tenho certeza que não vai se arrepender!\n");
+                    }
+
+                    else if(strcasecmp(respostavenda, "nao") == 0){
+                        printf("Poxa, tudo bem, caso mude de ideia estaremos pronto para te atender novamente!\n");
+                    }
+
+                    else {
+                        printf("Resposta invalida\n");
+                    }
+                break;
+
+                case 3:
+                    printf("No Palio, conseguimos pegar ele para troca no valor de R$ 20.000\n");
+                    printf("Nesse valor, temos 2 carros disponivel, gostaria de dar uma olhada no nosso estoque?\n");
+                    scanf("%9s", respostavenda);
+
+                    if(strcasecmp(respostavenda, "sim") == 0){
+                        printf("Que maravilha, vamos ver nosso estoque e você diz qual melhor te agrada!\n");
+                    }
+
+                    else if(strcasecmp(respostavenda,"nao") == 0){
+                        printf("Poxa, tudo bem, caso mude de ideia estaremos pronto para te atender novamente!\n");
+                    }
+
+                    else {
+                        printf("Resposta invalida\n");
+                    }
+                break;
 
             }
             break;
         
         case 4:
             printf("Você escolheu olhar o estoque!\n");
+            printf("No momento temos disponivel esses carros\n");
+            printf("Celta\n");
+            printf("Vectra\n");
+            printf("Palio\n");
             break;
 
         case 5:
